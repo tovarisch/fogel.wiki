@@ -1,0 +1,1 @@
+Type definition contains names of field their types and relations between them.
