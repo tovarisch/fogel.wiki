@@ -1,0 +1,1 @@
+Instance of "Type" with actual values, defined "derivedReferences" an bounded fields.
