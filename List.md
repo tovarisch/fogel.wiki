@@ -1,0 +1,1 @@
+Simply a list of enumerable values to make switching fields part of protocol.
